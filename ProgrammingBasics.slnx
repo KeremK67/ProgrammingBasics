@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="P1_HelloWorld/P1_HelloWorld.csproj" />
+  <Project Path="P2_GetValue/P2_GetValue.csproj" />
+  <Project Path="P3_CollectionProcess/P3_CollectionProcess.csproj" />
+  <Project Path="P4_AreaAndPerimeterCalculation/P4_AreaAndPerimeterCalculation.csproj" />
+  <Project Path="P5_GPACalculation/P5_GPACalculation.csproj" />
+</Solution>
